@@ -1,0 +1,5 @@
+# meier-jonas5/dotfiles
+*.log
+.pytest_cache/
+.DS_Store
+*.local
